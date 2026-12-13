@@ -4,7 +4,7 @@
 #include "ILuauHost.h"
 #include "lua.h"
 
-namespace Luwow::Rects {
+namespace Noctua::Rects {
     using ILuauModule = Luwow::Engine::ILuauModule;
     using ILuauHost = Luwow::Engine::ILuauHost;
     using RunMode = Luwow::Engine::RunMode;
@@ -21,4 +21,4 @@ namespace Luwow::Rects {
         const char* getModuleAlias() const override;
         const LuauExport* getExports() const override;
     };
-} // namespace Luwow::Rects
+} // namespace Noctua::Rects

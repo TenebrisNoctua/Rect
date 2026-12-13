@@ -15,7 +15,7 @@ The implementation lives in `RectCore`, a small static library other libraries l
 ## Library Documentation
 
 ```luau
-local Rect = require("@Luwow/rect")
+local Rect = require("@Noctua/rect")
 ```
 
 ### `Rect.new(position: vector, size: vector) -> Rect`
@@ -44,12 +44,12 @@ The area both cover, empty when they don't overlap.
 ```cpp
 #include "RectCore.h"
 
-using Luwow::Rects::Rect;
+using Noctua::Rects::Rect;
 
-Luwow::Rects::registerRect(L);                  // once, in the module's initialize
-Luwow::Rects::pushRect(L, Rect{ 0, 0, 100, 50 });
+Noctua::Rects::registerRect(L);                  // once, in the module's initialize
+Noctua::Rects::pushRect(L, Rect{ 0, 0, 100, 50 });
 
-Rect rect = Luwow::Rects::checkRect(L, 1);      // raises for anything else
+Rect rect = Noctua::Rects::checkRect(L, 1);      // raises for anything else
 bool inside = rect.contains(10, 10);
 ```
 

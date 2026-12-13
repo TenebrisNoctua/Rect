@@ -5,7 +5,7 @@
 struct lua_State;
 
 // Rect values, usable from Luau and C++ alike. A Rect is a rectangle in whole pixels.
-namespace Luwow::Rects {
+namespace Noctua::Rects {
     // Userdata tag reserved for Rect, below Luau's limit of 128
     inline constexpr int RectTag = 123;
 

@@ -6,7 +6,7 @@
 #include <cstring>
 #include <new>
 
-namespace Luwow::Rects {
+namespace Noctua::Rects {
     static constexpr const char* LockedMessage = "The metatable is locked";
 
     bool isRect(lua_State* L, int index) {
@@ -94,7 +94,7 @@ namespace Luwow::Rects {
         if (registered) return;
 
         // luaL_newmetatable keeps the table in the registry
-        luaL_newmetatable(L, "Luwow.Rect");
+        luaL_newmetatable(L, "Noctua.Rect");
         lua_pushcfunction(L, rect_index, "Rect.__index");
         lua_setfield(L, -2, "__index");
         lua_pushcfunction(L, rect_namecall, "Rect.__namecall");

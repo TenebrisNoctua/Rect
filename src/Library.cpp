@@ -4,7 +4,7 @@
 
 #include <cmath>
 
-namespace Luwow::Rects {
+namespace Noctua::Rects {
     ILuauModule* Library::initialize(ILuauHost* host) {
         registerRect(host->getMainState());
         return new Library();
@@ -44,7 +44,7 @@ namespace Luwow::Rects {
     }
 
     const char* Library::getModuleAlias() const {
-        return "Luwow";
+        return "Noctua";
     }
 
     static LuauExport exports[] = {
@@ -55,6 +55,6 @@ namespace Luwow::Rects {
     const LuauExport* Library::getExports() const {
         return exports;
     }
-} // namespace Luwow::Rects
+} // namespace Noctua::Rects
 
-LUWOW_REGISTER_MODULE(Luwow::Rects::Library)
+LUWOW_REGISTER_MODULE(Noctua::Rects::Library)
